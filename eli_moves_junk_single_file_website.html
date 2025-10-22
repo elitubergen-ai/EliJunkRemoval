@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EliMovesJunk — Local Junk Removal</title>
+  <meta name="description" content="EliMovesJunk - Fast, friendly, local junk removal. Serving your area Monday–Saturday 7AM–10PM." />
+  <style>
+    :root{--accent:#1f9fff;--bg:#f6f7fb;--card:#ffffff;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;background:linear-gradient(180deg,#f6f7fb, #eef3fb);color:#0f172a}
+    .container{max-width:1000px;margin:28px auto;padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#0ea5a4);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+    h1{margin:0;font-size:20px}
+    nav a{margin-left:12px;text-decoration:none;color:var(--muted);font-weight:600}
+    .hero{background:var(--card);padding:22px;border-radius:14px;box-shadow:0 6px 20px rgba(15,23,42,0.06);margin-top:18px;display:flex;gap:18px;align-items:center}
+    .hero-left{flex:1}
+    .cta{display:flex;gap:12px;margin-top:14px}
+    .btn{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn.secondary{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+    .info{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    .services{margin-top:18px}
+    ul{padding-left:18px}
+    footer{margin-top:22px;text-align:center;color:var(--muted);font-size:14px}
+    @media (max-width:800px){.grid{grid-template-columns:1fr}.hero{flex-direction:column;align-items:flex-start}.brand h1{font-size:18px}}
+    .contact-form{display:grid;gap:8px}
+    input,textarea{padding:10px;border-radius:8px;border:1px solid #e6e9ef;font-size:14px}
+    label{font-weight:600;font-size:13px}
+    .small{font-size:13px;color:var(--muted)}
+    .quick-contact-img{width:100%;border-radius:8px;margin-top:10px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">EMJ</div>
+        <div>
+          <h1>EliMovesJunk</h1>
+          <div class="small">Fast • Local • Friendly</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-left">
+        <h2 id="hero-title">Need junk gone today? We’ll handle it.</h2>
+        <p class="small">EliMovesJunk offers same-day pickup for furniture, appliances, yard debris, construction debris, hoarding cleanouts and more. Reliable, insured, and affordable.</p>
+        <div class="cta">
+          <a class="btn" href="tel:919-356-3400">Call 919-356-3400</a>
+          <a class="btn secondary" href="#contact">Get a free quote</a>
+        </div>
+        <div class="info">
+          <div class="small card">Hours: Mon–Sat, 7:00 AM – 10:00 PM</div>
+          <div class="small card">Email: <a href="mailto:elimovesjunk@gmail.com">elimovesjunk@gmail.com</a></div>
+          <div class="small card">Serving the local area</div>
+        </div>
+      </div>
+      <div style="min-width:220px">
+        <svg width="220" height="140" viewBox="0 0 220 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="6" y="40" width="160" height="60" rx="8" fill="#ffffff" stroke="#e6eefb"/>
+          <rect x="160" y="58" width="46" height="44" rx="6" fill="#1f9fff"/>
+          <rect x="24" y="32" width="50" height="36" rx="6" fill="#0ea5a4"/>
+          <circle cx="60" cy="110" r="14" fill="#111827"/>
+          <circle cx="170" cy="110" r="14" fill="#111827"/>
+          <circle cx="60" cy="110" r="8" fill="#9ca3af"/>
+          <circle cx="170" cy="110" r="8" fill="#9ca3af"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <h3>What we remove</h3>
+      <div class="grid">
+        <div class="card">
+          <strong>Household Items</strong>
+          <p class="small">Sofas, mattresses, TVs, appliances, boxes — we haul it away.</p>
+        </div>
+        <div class="card">
+          <strong>Yard & Construction Debris</strong>
+          <p class="small">Brush, debris, lumber, drywall, and renovation waste.</p>
+        </div>
+        <div class="card">
+          <strong>Cleanouts</strong>
+          <p class="small">Garage, attic, estate, and hoarding cleanouts — discreet and respectful.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" style="margin-top:18px">
+      <h3>Pricing (example)</h3>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:10px">
+        <div class="card" style="flex:1;min-width:220px">Small load starting at <strong>$99</strong></div>
+        <div class="card" style="flex:1;min-width:220px">1/4 truck load starting at <strong>$199</strong></div>
+        <div class="card" style="flex:1;min-width:220px">Full truck load — call for a free estimate</div>
+      </div>
+      <p class="small" style="margin-top:10px">Final price depends on volume, weight, and disposal fees. We offer transparent, on-site estimates.</p>
+    </section>
+
+    <section id="contact" style="margin-top:18px">
+      <h3>Contact & Free Quote</h3>
+      <div style="display:grid;gap:12px;grid-template-columns:1fr 320px;align-items:start">
+        <div class="card">
+          <form class="contact-form" onsubmit="handleSubmit(event)">
+            <label for="name">Name</label>
+            <input id="name" name="name" required placeholder="Your name" />
+
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" required placeholder="919-555-1234" />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" placeholder="you@example.com" />
+
+            <label for="address">Address / Pickup location</label>
+            <input id="address" name="address" placeholder="Street, city" />
+
+            <label for="details">What do you need removed?</label>
+            <textarea id="details" name="details" rows="4" placeholder="Short description"></textarea>
+
+            <div style="display:flex;gap:8px;align-items:center;justify-content:space-between;padding-top:6px">
+              <small class="small">Hours: Mon–Sat, 7:00 AM – 10:00 PM</small>
+              <div style="display:flex;gap:8px">
+                <a class="btn" href="tel:919-356-3400">Call</a>
+                <button type="submit" class="btn secondary" style="background:transparent;border-color:var(--accent);color:var(--accent)">Send</button>
+              </div>
+            </div>
+          </form>
+          <p class="small" style="margin-top:8px">This form uses your email client to send a prefilled message. No data is stored on this site.</p>
+        </div>
+
+        <div class="card">
+          <strong>Quick contact</strong>
+          <p class="small">Phone: <a href="tel:919-356-3400">919-356-3400</a></p>
+          <p class="small">Email: <a href="mailto:elimovesjunk@gmail.com">elimovesjunk@gmail.com</a></p>
+          <p class="small">Hours: Mon–Sat, 7:00 AM – 10:00 PM</p>
+          <img src="ChatGPT Image Oct 21, 2025, 12_37_54 PM.png" alt="Eli's Junk Removal Logo" class="quick-contact-img" />
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="small">© <span id="year"></span> EliMovesJunk — All rights reserved • <a href="mailto:elimovesjunk@gmail.com">elimovesjunk@gmail.com</a></div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const form = e.target;
+      const data = {
+        name: form.name.value,
+        phone: form.phone.value,
+        email: form.email.value,
+        address: form.address.value,
+        details: form.details.value,
+      };
+      const subject = encodeURIComponent('EliMovesJunk Quote Request from ' + data.name);
+      const body = encodeURIComponent(`Name: ${data.name}\nPhone: ${data.phone}\nEmail: ${data.email}\nAddress: ${data.address}\n\nDetails:\n${data.details}`);
+      window.location.href = `mailto:elimovesjunk@gmail.com?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
